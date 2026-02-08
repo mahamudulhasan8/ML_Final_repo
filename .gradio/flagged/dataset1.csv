@@ -1,0 +1,3 @@
+Pregnancies,Glucose,Blood Pressure,Skin Thickness,Insulin,BMI,Diabetes Pedigree Function,Age,Prediction Result,timestamp
+6,0.05,15,1,0.0002,37,8,40,,2026-02-08 13:48:12.122206
+,,,,,,,,,2026-02-08 14:03:17.295227
